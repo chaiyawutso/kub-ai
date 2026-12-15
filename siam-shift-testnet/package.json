@@ -1,0 +1,21 @@
+{
+  "name": "agent-quests",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@bitkub-chain/sdk.js": "1.0.1",
+    "@openzeppelin/contracts": "5.4.0",
+    "@walletconnect/sign-client": "2.26.2",
+    "ethers": "6.16.0",
+    "qrcode-generator": "2.0.4",
+    "solc": "0.8.30"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs"
+  }
+}

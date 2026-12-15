@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151932">
+<meta name="description" content="Pick five quests, budget six energy points, and watch your agent race through pixel-art Bangkok.">
+<title>Agent Quests</title>
+<link rel="icon" href="data:image/svg+xml,__APP_ICON__">
+<style>__STYLE__</style>
+</head>
+<body>
+<main id="stage" aria-label="Agent Quests">
+__NEIGHBORHOODS__
+<canvas id="city" aria-label="Drag to explore Bangkok. Tap a resident to see their story."></canvas>
+<div id="shade"></div>
+<div id="markers"></div>
+<header>
+<div id="brand"></div>
+<button class="hud" id="clock" data-act="weather" title="Time and seasons"></button>
+<div class="tools">
+<button class="hud" id="wallet" data-act="wallet" aria-label="My tokens"></button>
+<button class="hud sq" id="sound" data-act="sound" title="Toggle sound"></button>
+<button class="hud sq" data-act="settings" title="Settings" id="gear"></button>
+</div>
+<button id="profile" class="hud" data-act="wallet" aria-label="Player profile"></button>
+<button id="kub-wallet-button" class="hud" type="button" data-act="kub-wallet"><span class="wallet-label">Connect wallet</span></button>
+</header>
+<aside class="hud" id="panel" aria-label="Quest queue"></aside>
+<div id="radar">
+<button class="map" data-act="map" title="City map"><canvas id="mini" width="320" height="320"></canvas><b>N</b></button>
+<div class="cam"><button class="hud sq" data-act="in" title="Zoom in">+</button><button class="hud sq" data-act="out" title="Zoom out">−</button><button class="hud sq" data-act="follow" id="follow" title="Follow agent"></button></div>
+</div>
+<nav id="menu" aria-label="Game menu"></nav>
+<div id="notice" class="hud" role="status"></div>
+</main>
+<dialog id="modal" aria-labelledby="dialogtitle"></dialog>
+<script>__SCRIPT__</script>
+<!--
+__LICENSE__
+-->
+</body></html>

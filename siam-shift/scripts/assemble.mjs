@@ -1,0 +1,14 @@
+import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
+import {Script} from 'node:vm';
+const read=file=>readFileSync('worker/'+file,'utf8'), blob=file=>readFileSync('worker/'+file).toString('base64');
+const server=read('index.js'), rewards=read('rules.js');
+const game=[rewards,...['content','sprites','items','icons','world','kub-wallet','app'].map(file=>read(file+'.js'))].join('\n');
+new Script(game);
+const style=read('game.css').replace('__REG__',blob('kanit.ttf')).replace('__BOLD__',blob('kanit-bold.ttf'));
+const maps=['chinatown','stadium','siam','ratcha','park'].map((n,i)=>'<img id="scene'+i+'" alt="" hidden src="data:image/webp;base64,'+blob(n+'.webp')+'">').join('');
+const html=read('game.html').replace('__STYLE__',()=>style).replace('__NEIGHBORHOODS__',()=>maps).replace('__LICENSE__',()=>read('OFL.txt')).replace('__SCRIPT__',()=>game);
+const moduleCode=rewards+'\n'+server.replace("'__GAME__'",()=>JSON.stringify(html))+'\n'+read('api.js');
+mkdirSync('dist/server',{recursive:true});
+writeFileSync('dist/server/index.js',moduleCode);
+if(process.argv.includes('--standalone'))writeFileSync('../Siam-Shift.html',html);
+console.log('Built '+Buffer.byteLength(moduleCode)+' byte single file');

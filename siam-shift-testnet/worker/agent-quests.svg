@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" role="img" aria-label="Agent Quests">
+  <rect width="32" height="32" rx="6" fill="#151b36"/>
+  <g transform="translate(3.3 8) skewX(-9)" fill-rule="evenodd">
+    <path fill="#fffdf1" d="M2 15V2h2V0h8v2h2v13h-4v-4H6v4zM6 4v4h4V4z"/>
+    <path fill="#ffda39" d="M16 2h2V0h8v2h2v11h-2v1h3v3h-5v-2h-6v-2h-2zM20 4v7h2V9h2V4z"/>
+  </g>
+</svg>

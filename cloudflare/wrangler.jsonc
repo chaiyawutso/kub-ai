@@ -1,0 +1,23 @@
+{
+  "name": "siam-shift-testnet",
+  "main": "./index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "siam-shift-testnet",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "vars": {
+    "WALLETCONNECT_PROJECT_ID": "ed5a98a096400fb0c1a07abd5880db2c"
+  }
+}

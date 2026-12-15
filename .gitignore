@@ -1,0 +1,13 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+.wrangler/
+
+# Release archives
+*.tar.gz
+*.zip
+
+# Local environment and OS files
+.env
+.env.*
+.DS_Store
